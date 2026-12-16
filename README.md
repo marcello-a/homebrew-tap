@@ -4,6 +4,7 @@
 and see which one needs you. A native macOS terminal built on Ghostty.
 
 ```sh
+brew trust --cask marcello-a/tap/planchette   # Homebrew loads third-party casks only when trusted
 brew install --cask marcello-a/tap/planchette
 ```
 

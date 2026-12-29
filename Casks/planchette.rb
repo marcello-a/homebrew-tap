@@ -1,6 +1,6 @@
 cask "planchette" do
-  version "0.2.60"
-  sha256 "8efd05703590bc7dedff06813c8c9621767f675333fa7b729cf7027d578a5d78"
+  version "0.2.61"
+  sha256 "096b0449cd64a819bcf91d42f3653177653054409529db69b6126964c477c6b0"
 
   url "https://github.com/marcello-a/Planchette/releases/download/v#{version}/Planchette.zip"
   name "Planchette"
